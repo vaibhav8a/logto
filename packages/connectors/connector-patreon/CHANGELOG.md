@@ -1,5 +1,11 @@
 # @logto/connector-patreon
 
+## 1.2.9
+
+### Patch Changes
+
+- @logto/connector-oauth@1.7.9
+
 ## 1.2.8
 
 ### Patch Changes

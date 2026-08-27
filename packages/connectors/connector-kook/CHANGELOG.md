@@ -1,5 +1,11 @@
 # @logto/connector-kook
 
+## 0.4.9
+
+### Patch Changes
+
+- @logto/connector-oauth@1.7.9
+
 ## 0.4.8
 
 ### Patch Changes

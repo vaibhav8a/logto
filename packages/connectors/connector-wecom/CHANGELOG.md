@@ -1,5 +1,12 @@
 # @logto/connector-wecom
 
+## 0.6.3
+
+### Patch Changes
+
+- Updated dependencies [16f4b2e732]
+  - @logto/shared@3.4.3
+
 ## 0.6.2
 
 ### Patch Changes
